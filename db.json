@@ -1,0 +1,923 @@
+{
+  "notices": [
+    {
+      "id": "1",
+      "title": "Winter Internship Program 2026 Applications Open",
+      "description": "Applications are open for the Winter Internship Program across technology, operations, and community outreach teams.",
+      "details": "The Winter Internship Program offers a 6-week hands-on experience for students and recent graduates. Selected interns are paired with mentors, take part in real projects, and receive a certificate of completion. Applications close two weeks before the program start date. (Sample notice for demonstration only.)",
+      "category": "Internship Notice",
+      "date": "2026-12-02",
+      "status": "Published"
+    },
+    {
+      "id": "2",
+      "title": "Youth Leadership Summit - Registration Reminder",
+      "description": "Registration for the upcoming Youth Leadership Summit is still open. Seats are limited and allocated first come, first served.",
+      "details": "The Youth Leadership Summit brings together young leaders, mentors, and community partners for a full day of talks, workshops, and networking. Seating is limited, and registration is handled on a first-come, first-served basis. (Sample notice for demonstration only.)",
+      "category": "Event Announcement",
+      "date": "2026-11-28",
+      "status": "Published"
+    },
+    {
+      "id": "3",
+      "title": "Training & Workshop Schedule Updated",
+      "description": "The workshop schedule for the next quarter has been revised, with new sessions on public speaking and digital literacy.",
+      "details": "Our training calendar for the upcoming quarter has been revised. Workshops run every two weeks and cover public speaking, digital literacy, financial basics, and teamwork fundamentals. Each session is free for registered members. (Sample notice for demonstration only.)",
+      "category": "Training & Workshop",
+      "date": "2026-11-20",
+      "status": "Updated"
+    },
+    {
+      "id": "4",
+      "title": "Volunteer Recruitment for Community Outreach Drive",
+      "description": "Volunteers are needed to support the upcoming community outreach and environmental clean-up initiatives.",
+      "details": "YSSE is looking for volunteers to join the community outreach drive. Roles include event coordination, on-ground support, and documentation. No prior experience is required — training is provided to all volunteers before the event. (Sample notice for demonstration only.)",
+      "category": "Recruitment Notice",
+      "date": "2026-11-12",
+      "status": "Published"
+    },
+    {
+      "id": "5",
+      "title": "Office Hours Update for Walk-in Inquiries",
+      "description": "Please note the updated office hours for walk-in inquiries and program consultations starting this month.",
+      "details": "The office is open for walk-in inquiries Monday through Friday. Appointments outside these hours can be requested through the Contact page for program consultations and partnership discussions. (Sample notice for demonstration only.)",
+      "category": "General Announcement",
+      "date": "2026-11-03",
+      "status": "Published"
+    },
+    {
+      "id": "6",
+      "title": "Entrepreneurship Accelerator Pitch Day Announced",
+      "description": "Accelerator participants will pitch their final business plans to a panel of mentors and guests.",
+      "details": "Pitch Day marks the final milestone of the Entrepreneurship Accelerator program. Participants present their business plans to a panel of mentors and guests, with feedback and recognition for standout ideas. (Sample notice for demonstration only.)",
+      "category": "Event Announcement",
+      "date": "2026-10-25",
+      "status": "Published"
+    },
+    {
+      "id": "7",
+      "title": "Call for Mentors - Professional Skills Training",
+      "description": "Experienced professionals are invited to volunteer as mentors for the next round of Professional Skills Training.",
+      "details": "Experienced professionals are invited to volunteer a few hours a month as mentors. Mentors guide small groups through workplace communication, teamwork, and problem-solving exercises. (Sample notice for demonstration only.)",
+      "category": "Recruitment Notice",
+      "date": "2026-10-14",
+      "status": "Updated"
+    },
+    {
+      "id": "8",
+      "title": "Autumn Web Development Bootcamp Applications Closed",
+      "description": "Applications for the Autumn Web Development Bootcamp are now closed. Shortlisted applicants will be contacted by email.",
+      "details": "Thank you to everyone who applied for the Autumn Web Development Bootcamp. Applications are now closed and shortlisted applicants will be contacted by email. Look out for the next intake announcement on this page. (Sample notice for demonstration only.)",
+      "category": "Training & Workshop",
+      "date": "2026-09-30",
+      "status": "Closed"
+    },
+    {
+      "id": "9",
+      "title": "Summer Internship Certificates Ready for Collection",
+      "description": "Certificates for the Summer Internship cohort are ready. Interns can request a digital copy through the Contact page.",
+      "details": "Certificates of completion for the Summer Internship cohort have been prepared. Interns can request a digital copy through the Contact page by sharing their full name and internship team. (Sample notice for demonstration only.)",
+      "category": "Internship Notice",
+      "date": "2026-09-18",
+      "status": "Closed"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "YSSE Weekly Learning Session",
+      "description": "A relaxed online session where members share what they learned this week and work through a short practical exercise together.",
+      "category": "Learning",
+      "date": "2026-12-10",
+      "time": "08:00 PM",
+      "location": "Online"
+    },
+    {
+      "id": "2",
+      "title": "Youth Leadership Summit",
+      "description": "A full day of talks, panel discussions, and networking with young leaders, mentors, and community partners.",
+      "category": "Summit",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "Dhaka (venue to be announced)"
+    },
+    {
+      "id": "3",
+      "title": "Digital Skills Open Workshop",
+      "description": "An introductory hands-on session on web basics and productivity tools, open to all registered members.",
+      "category": "Workshop",
+      "date": "2026-12-20",
+      "time": "02:00 PM",
+      "location": "Online"
+    },
+    {
+      "id": "4",
+      "title": "Entrepreneurship Accelerator Pitch Day",
+      "description": "Accelerator participants present their final business plans to a panel of mentors and guests.",
+      "category": "Showcase",
+      "date": "2027-01-16",
+      "time": "11:00 AM",
+      "location": "Dhaka (venue to be announced)"
+    },
+    {
+      "id": "5",
+      "title": "Community Clean-up Drive",
+      "description": "Volunteers team up for a neighbourhood clean-up and a short awareness session on waste reduction.",
+      "category": "Community",
+      "date": "2026-11-29",
+      "time": "07:30 AM",
+      "location": "Dhaka (location shared with volunteers)"
+    },
+    {
+      "id": "6",
+      "title": "Career Readiness Webinar",
+      "description": "Practical tips on CVs, LinkedIn profiles, and interview preparation, followed by an open Q&A.",
+      "category": "Learning",
+      "date": "2026-11-15",
+      "time": "07:00 PM",
+      "location": "Online"
+    },
+    {
+      "id": "7",
+      "title": "Mentors & Members Networking Evening",
+      "description": "An informal evening for members to meet mentors, share project ideas, and find collaborators.",
+      "category": "Networking",
+      "date": "2026-10-24",
+      "time": "05:00 PM",
+      "location": "Dhaka (venue to be announced)"
+    },
+    {
+      "id": "8",
+      "title": "Public Speaking Practice Workshop",
+      "description": "Short speeches, structured feedback, and simple techniques to speak with more confidence.",
+      "category": "Workshop",
+      "date": "2026-10-03",
+      "time": "03:00 PM",
+      "location": "Online"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "Web Development Fundamentals",
+      "description": "Learn the building blocks of the modern web: HTML, CSS, and JavaScript, from first page to deployed site.",
+      "category": "Technology",
+      "duration": "8 Weeks",
+      "level": "Beginner",
+      "image": "/images/courses/web-development.jpg",
+      "enrollmentStatus": "Open",
+      "featured": true,
+      "overview": "An introductory, project-based course for learners who want to understand how websites are built. You will start with semantic HTML, style pages with modern CSS (Flexbox and Grid), add interactivity with JavaScript, and finish by publishing a small responsive portfolio site.",
+      "objectives": [
+        "Write well-structured, accessible HTML documents",
+        "Style responsive layouts with CSS Flexbox and Grid",
+        "Understand JavaScript fundamentals: variables, functions, arrays, and events",
+        "Use browser developer tools to inspect and debug pages",
+        "Publish a static website with Git and GitHub Pages"
+      ],
+      "curriculum": [
+        {
+          "title": "Introduction to Web Development",
+          "summary": "How the web works, browsers, servers, and setting up VS Code."
+        },
+        {
+          "title": "HTML Fundamentals",
+          "summary": "Semantic elements, forms, links, images, and accessibility basics."
+        },
+        {
+          "title": "CSS Fundamentals",
+          "summary": "Selectors, the box model, typography, colours, and units."
+        },
+        {
+          "title": "Responsive Layouts",
+          "summary": "Flexbox, CSS Grid, media queries, and mobile-first design."
+        },
+        {
+          "title": "JavaScript Basics",
+          "summary": "Variables, data types, conditionals, loops, and functions."
+        },
+        {
+          "title": "DOM & Events",
+          "summary": "Selecting elements, handling clicks and form input, updating the page."
+        },
+        {
+          "title": "Version Control with Git",
+          "summary": "Commits, branches, and pushing code to GitHub."
+        },
+        {
+          "title": "Capstone: Portfolio Website",
+          "summary": "Plan, build, and deploy a personal responsive portfolio."
+        }
+      ],
+      "prerequisites": [
+        "Basic computer knowledge",
+        "Comfortable using a web browser",
+        "A laptop or desktop computer"
+      ],
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive Design",
+        "Git"
+      ],
+      "mode": "Online",
+      "schedule": "Tue & Thu, 7:00 – 9:00 PM",
+      "weeklyHours": 5,
+      "language": "English & Bangla",
+      "startDate": "2027-01-12",
+      "enrollmentDeadline": "2027-01-05",
+      "seats": 40,
+      "seatsFilled": 26,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "2",
+      "title": "UI/UX Design Essentials",
+      "description": "Discover how to research users, sketch ideas, and design clean, usable interfaces with Figma.",
+      "category": "Design",
+      "duration": "6 Weeks",
+      "level": "Beginner",
+      "image": "/images/courses/ui-ux-design.jpg",
+      "enrollmentStatus": "Open",
+      "featured": true,
+      "overview": "This course introduces the user-centred design process. Through weekly exercises you will interview users, map their journeys, create wireframes, and turn them into high-fidelity, interactive prototypes in Figma that follow established usability and accessibility principles.",
+      "objectives": [
+        "Explain the user-centred design process from research to testing",
+        "Create user personas and journey maps from interview findings",
+        "Design wireframes and high-fidelity screens in Figma",
+        "Apply visual hierarchy, colour, and typography principles",
+        "Run a simple usability test and iterate on feedback"
+      ],
+      "curriculum": [
+        {
+          "title": "Foundations of UX",
+          "summary": "What UX and UI are, design thinking, and the double-diamond model."
+        },
+        {
+          "title": "User Research",
+          "summary": "Interviews, surveys, personas, and empathy maps."
+        },
+        {
+          "title": "Information Architecture",
+          "summary": "User flows, sitemaps, and card sorting."
+        },
+        {
+          "title": "Wireframing in Figma",
+          "summary": "Frames, auto layout, components, and low-fidelity layouts."
+        },
+        {
+          "title": "Visual Design & Accessibility",
+          "summary": "Grids, colour contrast, typography scales, and design systems."
+        },
+        {
+          "title": "Prototyping & Usability Testing",
+          "summary": "Interactive prototypes, test scripts, and iterating on results."
+        }
+      ],
+      "prerequisites": [
+        "No prior design experience required",
+        "A free Figma account",
+        "Curiosity about how people use technology"
+      ],
+      "skills": [
+        "Figma",
+        "User Research",
+        "Wireframing",
+        "Prototyping",
+        "Accessibility"
+      ],
+      "mode": "Hybrid",
+      "schedule": "Saturdays, 10:00 AM – 1:00 PM",
+      "weeklyHours": 4,
+      "language": "English",
+      "startDate": "2027-01-16",
+      "enrollmentDeadline": "2027-01-08",
+      "seats": 30,
+      "seatsFilled": 21,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "3",
+      "title": "Data Analysis with Spreadsheets",
+      "description": "Turn raw data into clear insights using spreadsheet formulas, pivot tables, and charts.",
+      "category": "Data & Analytics",
+      "duration": "5 Weeks",
+      "level": "Beginner",
+      "image": "",
+      "enrollmentStatus": "Closing Soon",
+      "featured": false,
+      "overview": "A practical introduction to data analysis using tools almost every workplace already has: Google Sheets and Microsoft Excel. You will clean messy data, summarise it with formulas and pivot tables, and present your findings with charts and a simple dashboard.",
+      "objectives": [
+        "Organise and clean datasets for analysis",
+        "Use core formulas such as SUMIFS, COUNTIFS, and XLOOKUP",
+        "Summarise large datasets with pivot tables",
+        "Choose the right chart to communicate a finding",
+        "Build a one-page dashboard for a real-world dataset"
+      ],
+      "curriculum": [
+        {
+          "title": "Spreadsheet Foundations",
+          "summary": "Cells, ranges, data types, and keyboard shortcuts."
+        },
+        {
+          "title": "Cleaning Data",
+          "summary": "Removing duplicates, text functions, and data validation."
+        },
+        {
+          "title": "Formulas & Functions",
+          "summary": "Logical, lookup, and conditional aggregation functions."
+        },
+        {
+          "title": "Pivot Tables",
+          "summary": "Grouping, filtering, and calculated fields."
+        },
+        {
+          "title": "Charts & Dashboards",
+          "summary": "Chart selection, formatting, and building a summary dashboard."
+        }
+      ],
+      "prerequisites": [
+        "Basic computer knowledge",
+        "Access to Google Sheets or Microsoft Excel"
+      ],
+      "skills": [
+        "Google Sheets",
+        "Excel",
+        "Pivot Tables",
+        "Data Cleaning",
+        "Data Visualisation"
+      ],
+      "mode": "Online",
+      "schedule": "Mon & Wed, 8:00 – 9:30 PM",
+      "weeklyHours": 3,
+      "language": "English & Bangla",
+      "startDate": "2027-01-04",
+      "enrollmentDeadline": "2026-12-22",
+      "seats": 50,
+      "seatsFilled": 46,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "4",
+      "title": "Full-Stack JavaScript: APIs & Databases",
+      "description": "Build and connect REST APIs, databases, and a React front end into one complete web application.",
+      "category": "Technology",
+      "duration": "10 Weeks",
+      "level": "Advanced",
+      "image": "",
+      "enrollmentStatus": "Open",
+      "featured": false,
+      "overview": "Designed for learners who already know JavaScript and a front-end framework, this course covers the server side of web development. You will design a REST API with Node.js and Express, persist data in a database, add authentication, and connect everything to a React client before deploying it.",
+      "objectives": [
+        "Design RESTful endpoints and handle requests with Express",
+        "Model and query data in a relational database",
+        "Implement secure authentication and input validation",
+        "Connect a React front end to your API with the Fetch API",
+        "Test, document, and deploy a full-stack application"
+      ],
+      "curriculum": [
+        {
+          "title": "Node.js & npm Refresher",
+          "summary": "Modules, async/await, and project structure."
+        },
+        {
+          "title": "Building REST APIs with Express",
+          "summary": "Routing, middleware, status codes, and error handling."
+        },
+        {
+          "title": "Databases & SQL",
+          "summary": "Schema design, relationships, and queries with PostgreSQL."
+        },
+        {
+          "title": "Authentication & Security",
+          "summary": "Password hashing, sessions vs tokens, and common vulnerabilities."
+        },
+        {
+          "title": "Connecting the Front End",
+          "summary": "Fetching data in React, loading and error states, forms."
+        },
+        {
+          "title": "Testing & Documentation",
+          "summary": "API tests, environment variables, and writing API docs."
+        },
+        {
+          "title": "Deployment & Capstone",
+          "summary": "Deploying API and client, then presenting a final project."
+        }
+      ],
+      "prerequisites": [
+        "Solid JavaScript fundamentals (ES6+)",
+        "Experience building a React or similar front-end project",
+        "Familiarity with Git and the command line"
+      ],
+      "skills": [
+        "Node.js",
+        "Express",
+        "SQL",
+        "REST APIs",
+        "Authentication"
+      ],
+      "mode": "Online",
+      "schedule": "Mon, Wed & Fri, 8:00 – 10:00 PM",
+      "weeklyHours": 8,
+      "language": "English",
+      "startDate": "2027-02-01",
+      "enrollmentDeadline": "2027-01-20",
+      "seats": 25,
+      "seatsFilled": 11,
+      "fee": "Free",
+      "certificate": "Certificate of completion + project review"
+    },
+    {
+      "id": "5",
+      "title": "Introduction to Python Programming",
+      "description": "Start coding with Python, one of the most beginner-friendly and widely used programming languages.",
+      "category": "Technology",
+      "duration": "10 Weeks",
+      "level": "Beginner",
+      "image": "",
+      "enrollmentStatus": "Upcoming",
+      "featured": false,
+      "overview": "A gentle, hands-on introduction to programming. You will learn to think like a programmer, write Python scripts that solve everyday problems, work with files and data, and complete small projects such as a quiz game and a budget tracker.",
+      "objectives": [
+        "Write, run, and debug Python programs",
+        "Use variables, conditionals, loops, and functions",
+        "Work with lists, dictionaries, and files",
+        "Break problems down into smaller, testable steps",
+        "Build two small command-line projects"
+      ],
+      "curriculum": [
+        {
+          "title": "Getting Started",
+          "summary": "Installing Python, the REPL, and your first script."
+        },
+        {
+          "title": "Control Flow",
+          "summary": "Conditionals, loops, and boolean logic."
+        },
+        {
+          "title": "Functions",
+          "summary": "Parameters, return values, and scope."
+        },
+        {
+          "title": "Data Structures",
+          "summary": "Lists, tuples, dictionaries, and sets."
+        },
+        {
+          "title": "Files & Errors",
+          "summary": "Reading/writing files and handling exceptions."
+        },
+        {
+          "title": "Mini Projects",
+          "summary": "Quiz game and personal budget tracker."
+        }
+      ],
+      "prerequisites": [
+        "Basic computer knowledge",
+        "No programming experience required"
+      ],
+      "skills": [
+        "Python",
+        "Problem Solving",
+        "Debugging",
+        "Data Structures"
+      ],
+      "mode": "Online",
+      "schedule": "Sun & Tue, 7:30 – 9:00 PM",
+      "weeklyHours": 4,
+      "language": "English & Bangla",
+      "enrollmentOpens": "2027-01-20",
+      "startDate": "2027-03-01",
+      "enrollmentDeadline": "2027-02-20",
+      "seats": 60,
+      "seatsFilled": 0,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "6",
+      "title": "Public Speaking & Presentation Skills",
+      "description": "Build the confidence to present ideas clearly, persuasively, and calmly in front of any audience.",
+      "category": "Communication",
+      "duration": "4 Weeks",
+      "level": "Beginner",
+      "image": "/images/courses/public-speaking.jpg",
+      "enrollmentStatus": "Open",
+      "featured": false,
+      "overview": "Through short talks, peer feedback, and video review, this course helps you structure a message, manage nervousness, and use your voice, body language, and slides effectively. Every participant delivers a final five-minute presentation.",
+      "objectives": [
+        "Structure a talk with a clear opening, body, and conclusion",
+        "Use techniques to manage speaking anxiety",
+        "Apply voice, pace, and body language intentionally",
+        "Design simple, audience-friendly slides",
+        "Give and receive constructive feedback"
+      ],
+      "curriculum": [
+        {
+          "title": "Finding Your Message",
+          "summary": "Audience analysis and the one-sentence takeaway."
+        },
+        {
+          "title": "Structure & Storytelling",
+          "summary": "Openings, transitions, stories, and strong endings."
+        },
+        {
+          "title": "Delivery Skills",
+          "summary": "Voice, eye contact, gestures, and handling questions."
+        },
+        {
+          "title": "Final Presentations",
+          "summary": "Rehearsal, peer review, and a recorded final talk."
+        }
+      ],
+      "prerequisites": [
+        "None. Open to all learners",
+        "Willingness to practise speaking in a group"
+      ],
+      "skills": [
+        "Public Speaking",
+        "Storytelling",
+        "Slide Design",
+        "Confidence"
+      ],
+      "mode": "In-person",
+      "schedule": "Fridays, 3:00 – 5:30 PM",
+      "weeklyHours": 3,
+      "language": "English & Bangla",
+      "startDate": "2027-01-15",
+      "enrollmentDeadline": "2027-01-10",
+      "seats": 24,
+      "seatsFilled": 15,
+      "fee": "Free",
+      "certificate": "Certificate of participation"
+    },
+    {
+      "id": "7",
+      "title": "Entrepreneurship & Startup Basics",
+      "description": "Turn an idea into a tested business concept with lean startup tools and a pitch-ready plan.",
+      "category": "Business",
+      "duration": "6 Weeks",
+      "level": "Intermediate",
+      "image": "/images/courses/entrepreneurship.jpg",
+      "enrollmentStatus": "Open",
+      "featured": true,
+      "overview": "Working in small teams, you will identify a real problem, validate it with potential customers, and develop a business model using the Lean Canvas. The course ends with a demo-day style pitch to a panel of mentors.",
+      "objectives": [
+        "Identify and validate a customer problem",
+        "Build a Lean Canvas and value proposition",
+        "Estimate costs, pricing, and basic unit economics",
+        "Plan a minimum viable product (MVP) experiment",
+        "Deliver a concise, persuasive investor-style pitch"
+      ],
+      "curriculum": [
+        {
+          "title": "The Entrepreneurial Mindset",
+          "summary": "Opportunity spotting and learning from failure."
+        },
+        {
+          "title": "Problem & Customer Discovery",
+          "summary": "Customer interviews and problem validation."
+        },
+        {
+          "title": "Business Model Design",
+          "summary": "Lean Canvas, value proposition, and competitors."
+        },
+        {
+          "title": "Financial Basics",
+          "summary": "Costs, pricing, break-even, and simple projections."
+        },
+        {
+          "title": "MVP & Experiments",
+          "summary": "Designing low-cost tests and measuring results."
+        },
+        {
+          "title": "Pitching Your Idea",
+          "summary": "Pitch deck structure, rehearsal, and demo day."
+        }
+      ],
+      "prerequisites": [
+        "Interest in starting a business or social enterprise",
+        "Basic spreadsheet skills are helpful",
+        "Ability to work in a team"
+      ],
+      "skills": [
+        "Lean Canvas",
+        "Customer Discovery",
+        "Pitching",
+        "Business Modelling"
+      ],
+      "mode": "Hybrid",
+      "schedule": "Sat & Sun, 4:00 – 6:00 PM",
+      "weeklyHours": 5,
+      "language": "English & Bangla",
+      "startDate": "2027-01-23",
+      "enrollmentDeadline": "2027-01-15",
+      "seats": 36,
+      "seatsFilled": 20,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "8",
+      "title": "Career Readiness: CV & Interview Skills",
+      "description": "Prepare a strong CV, a professional online profile, and the confidence to succeed in interviews.",
+      "category": "Career Development",
+      "duration": "3 Weeks",
+      "level": "Beginner",
+      "image": "/images/courses/career-readiness.jpg",
+      "enrollmentStatus": "Closing Soon",
+      "featured": false,
+      "overview": "A short, focused course for students and recent graduates entering the job market. You will rewrite your CV around achievements, optimise a LinkedIn profile, practise common interview questions with the STAR method, and take part in a mock interview with feedback.",
+      "objectives": [
+        "Write an achievement-focused, ATS-friendly CV",
+        "Create a professional LinkedIn profile",
+        "Answer behavioural questions using the STAR method",
+        "Research employers and prepare thoughtful questions",
+        "Complete a mock interview and act on feedback"
+      ],
+      "curriculum": [
+        {
+          "title": "CV & Cover Letters",
+          "summary": "Structure, action verbs, tailoring, and common mistakes."
+        },
+        {
+          "title": "Your Professional Brand",
+          "summary": "LinkedIn, networking, and job-search strategies."
+        },
+        {
+          "title": "Interview Preparation",
+          "summary": "STAR answers, mock interviews, and follow-up etiquette."
+        }
+      ],
+      "prerequisites": [
+        "Final-year students or recent graduates preferred",
+        "A draft CV (any format) to work on"
+      ],
+      "skills": [
+        "CV Writing",
+        "Interviewing",
+        "LinkedIn",
+        "Professional Communication"
+      ],
+      "mode": "Online",
+      "schedule": "Mon, Wed & Fri, 6:00 – 7:30 PM",
+      "weeklyHours": 4.5,
+      "language": "English",
+      "startDate": "2027-01-04",
+      "enrollmentDeadline": "2026-12-24",
+      "seats": 45,
+      "seatsFilled": 41,
+      "fee": "Free",
+      "certificate": "Certificate of participation"
+    },
+    {
+      "id": "9",
+      "title": "Community Project Management",
+      "description": "Plan, run, and evaluate impactful community projects with proven project-management methods.",
+      "category": "Community",
+      "duration": "6 Weeks",
+      "level": "Advanced",
+      "image": "/images/courses/community-projects.jpg",
+      "enrollmentStatus": "Closed",
+      "featured": false,
+      "overview": "For experienced volunteers and student-organisation leaders, this course applies project-management frameworks to social-impact work. You will scope a project, manage stakeholders and budgets, lead volunteers, and measure outcomes with a simple monitoring and evaluation plan.",
+      "objectives": [
+        "Define project scope, goals, and success measures",
+        "Create work-breakdown structures and timelines",
+        "Manage budgets, risks, and stakeholders",
+        "Recruit, coordinate, and motivate volunteer teams",
+        "Design a monitoring and evaluation (M&E) plan"
+      ],
+      "curriculum": [
+        {
+          "title": "Project Initiation",
+          "summary": "Needs assessment, problem trees, and project charters."
+        },
+        {
+          "title": "Planning & Scheduling",
+          "summary": "Work breakdown, Gantt charts, and milestones."
+        },
+        {
+          "title": "Budgets & Risk",
+          "summary": "Simple budgets, risk registers, and contingency planning."
+        },
+        {
+          "title": "Leading Volunteers",
+          "summary": "Roles, delegation, motivation, and conflict resolution."
+        },
+        {
+          "title": "Monitoring & Evaluation",
+          "summary": "Indicators, data collection, and impact reporting."
+        },
+        {
+          "title": "Project Showcase",
+          "summary": "Presenting a complete project plan for peer review."
+        }
+      ],
+      "prerequisites": [
+        "At least one year of volunteering or student-leadership experience",
+        "Basic spreadsheet skills"
+      ],
+      "skills": [
+        "Project Planning",
+        "Stakeholder Management",
+        "M&E",
+        "Team Leadership"
+      ],
+      "mode": "In-person",
+      "schedule": "Saturdays, 9:00 AM – 12:00 PM",
+      "weeklyHours": 3,
+      "language": "English & Bangla",
+      "startDate": "2026-12-05",
+      "enrollmentDeadline": "2026-11-28",
+      "seats": 30,
+      "seatsFilled": 30,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "10",
+      "title": "Youth Leadership Essentials",
+      "description": "Develop the self-awareness, teamwork, and decision-making skills that effective leaders rely on.",
+      "category": "Leadership",
+      "duration": "5 Weeks",
+      "level": "Intermediate",
+      "image": "/images/courses/leadership.jpg",
+      "enrollmentStatus": "Open",
+      "featured": true,
+      "overview": "Combining workshops, reflection, and group challenges, this course explores leadership styles, emotional intelligence, and ethical decision-making. Participants lead a small team challenge and receive structured peer and mentor feedback.",
+      "objectives": [
+        "Identify your leadership strengths and growth areas",
+        "Apply emotional intelligence in team situations",
+        "Facilitate productive meetings and group decisions",
+        "Handle conflict constructively",
+        "Lead a team challenge from planning to reflection"
+      ],
+      "curriculum": [
+        {
+          "title": "Understanding Leadership",
+          "summary": "Leadership styles, values, and self-assessment."
+        },
+        {
+          "title": "Emotional Intelligence",
+          "summary": "Self-awareness, empathy, and active listening."
+        },
+        {
+          "title": "Teams & Collaboration",
+          "summary": "Team roles, trust, and facilitation techniques."
+        },
+        {
+          "title": "Decisions & Conflict",
+          "summary": "Ethical decision-making and resolving disagreements."
+        },
+        {
+          "title": "Leadership in Action",
+          "summary": "Team challenge, reflection, and personal growth plan."
+        }
+      ],
+      "prerequisites": [
+        "Some experience working in a team (club, class, or volunteer group)",
+        "Commitment to attend all sessions"
+      ],
+      "skills": [
+        "Leadership",
+        "Emotional Intelligence",
+        "Facilitation",
+        "Conflict Resolution"
+      ],
+      "mode": "Hybrid",
+      "schedule": "Thursdays, 5:00 – 7:30 PM",
+      "weeklyHours": 3,
+      "language": "English & Bangla",
+      "startDate": "2027-01-21",
+      "enrollmentDeadline": "2027-01-14",
+      "seats": 32,
+      "seatsFilled": 18,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "11",
+      "title": "Academic Writing & Research Skills",
+      "description": "Learn to research effectively, cite sources correctly, and write clear academic essays and reports.",
+      "category": "Communication",
+      "duration": "6 Weeks",
+      "level": "Intermediate",
+      "image": "/images/courses/academic-writing.jpg",
+      "enrollmentStatus": "Upcoming",
+      "featured": false,
+      "overview": "Aimed at university students, this course builds the research and writing habits needed for assignments, theses, and scholarship essays. Topics include finding credible sources, note-taking, argument structure, referencing styles, and avoiding plagiarism.",
+      "objectives": [
+        "Find and evaluate credible academic sources",
+        "Plan and structure an argument-driven essay",
+        "Paraphrase, quote, and cite using APA style",
+        "Revise writing for clarity, cohesion, and tone",
+        "Understand academic integrity and avoid plagiarism"
+      ],
+      "curriculum": [
+        {
+          "title": "Research Strategies",
+          "summary": "Search techniques, databases, and evaluating sources."
+        },
+        {
+          "title": "Reading & Note-taking",
+          "summary": "Active reading, summarising, and organising notes."
+        },
+        {
+          "title": "Building an Argument",
+          "summary": "Thesis statements, outlines, and paragraph structure."
+        },
+        {
+          "title": "Referencing & Integrity",
+          "summary": "APA citations, reference managers, and plagiarism."
+        },
+        {
+          "title": "Editing & Feedback",
+          "summary": "Self-editing checklists and peer review workshops."
+        }
+      ],
+      "prerequisites": [
+        "Currently enrolled in college or university",
+        "Upper-intermediate English reading and writing"
+      ],
+      "skills": [
+        "Academic Writing",
+        "Research",
+        "APA Referencing",
+        "Critical Thinking"
+      ],
+      "mode": "Online",
+      "schedule": "Tuesdays, 7:00 – 9:00 PM",
+      "weeklyHours": 3,
+      "language": "English",
+      "enrollmentOpens": "2027-01-25",
+      "startDate": "2027-02-23",
+      "enrollmentDeadline": "2027-02-15",
+      "seats": 40,
+      "seatsFilled": 0,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    },
+    {
+      "id": "12",
+      "title": "Digital Marketing Fundamentals",
+      "description": "Understand how brands grow online through social media, content, SEO, and basic analytics.",
+      "category": "Business",
+      "duration": "5 Weeks",
+      "level": "Beginner",
+      "image": "",
+      "enrollmentStatus": "Open",
+      "featured": false,
+      "overview": "An overview of the digital marketing landscape for students, freelancers, and small organisations. You will plan a content calendar, learn the basics of search engine optimisation, run a mock social media campaign, and read simple analytics to judge what is working.",
+      "objectives": [
+        "Explain the core digital marketing channels and when to use them",
+        "Define target audiences and write a simple marketing plan",
+        "Create a content calendar for social media",
+        "Apply basic on-page SEO techniques",
+        "Read campaign metrics and suggest improvements"
+      ],
+      "curriculum": [
+        {
+          "title": "Marketing Foundations",
+          "summary": "Audiences, positioning, and the marketing funnel."
+        },
+        {
+          "title": "Social Media Marketing",
+          "summary": "Platforms, content formats, and community management."
+        },
+        {
+          "title": "Content & SEO",
+          "summary": "Keyword research, on-page SEO, and writing for the web."
+        },
+        {
+          "title": "Campaigns & Analytics",
+          "summary": "Running a mock campaign and reading key metrics."
+        }
+      ],
+      "prerequisites": [
+        "Basic computer and internet skills",
+        "Active use of at least one social media platform"
+      ],
+      "skills": [
+        "Social Media",
+        "SEO",
+        "Content Planning",
+        "Analytics"
+      ],
+      "mode": "Online",
+      "schedule": "Sun & Wed, 8:00 – 9:30 PM",
+      "weeklyHours": 3,
+      "language": "English & Bangla",
+      "startDate": "2027-01-17",
+      "enrollmentDeadline": "2027-01-10",
+      "seats": 50,
+      "seatsFilled": 27,
+      "fee": "Free",
+      "certificate": "Certificate of completion"
+    }
+  ]
+}

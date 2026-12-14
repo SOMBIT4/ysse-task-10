@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/*
+  YSSE design tokens (Tailwind v4 theme configuration).
+  These generate utilities such as bg-brand-600, text-ink, border-line, shadow-card.
+*/
+@theme {
+  --font-sans: "Segoe UI", "Poppins", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  --color-brand-50: #f2fbf6;
+  --color-brand-100: #d6f7e3;
+  --color-brand-200: #aeeec8;
+  --color-brand-300: #6fd9a0;
+  --color-brand-400: #2ec27a;
+  --color-brand-500: #1db36c;
+  --color-brand-600: #0a8a4a;
+  --color-brand-700: #066237;
+  --color-brand-800: #054e2c;
+  --color-brand-900: #04421f;
+  --color-brand-950: #022713;
+
+  --color-ink: #0d1f17;
+  --color-muted: #4a655a;
+  --color-line: #d9ede1;
+  --color-surface: #f5fbf7;
+
+  --shadow-card: 0 2px 8px rgb(6 98 55 / 0.06), 0 1px 2px rgb(6 98 55 / 0.04);
+  --shadow-card-hover: 0 14px 32px rgb(6 98 55 / 0.14);
+}
+
+/* Small set of base rules that cannot be expressed as utilities on a single element */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
